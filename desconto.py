@@ -1,3 +1,3 @@
 def calcular_desconto(preco, percentual):
-    desconto = preco * percentual / 100
+    desconto = percentual
     return preco - desconto
